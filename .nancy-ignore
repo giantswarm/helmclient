@@ -4,3 +4,5 @@ CVE-2025-47291 until=2027-01-01 # github.com/containerd/containerd@v1.7.36 since
 CVE-2026-48978 until=2027-01-01 # oras.land/oras-go@v1.2.7 since=2026-12-02
 CVE-2026-85732 until=2027-01-01 # oras.land/oras-go@v1.2.7 since=2026-12-02
 CVE-2026-85747 until=2027-01-01 # github.com/docker/distribution@v0.0.0-20191216044856-a8371794149d since=2026-12-02
+CVE-2026-124275 until=2027-01-15 # k8s.io/client-go@v0.36.4 since=2026-12-16
+CVE-2026-126533 until=2027-01-15 # k8s.io/client-go@v0.36.4 since=2026-12-16
