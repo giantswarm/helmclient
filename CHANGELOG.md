@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Remove the `github.com/dgrijalva/jwt-go` replace directive. Nothing imports that module, and the replace broke `go mod tidy` once `github.com/golang-jwt/jwt/v5` entered the module graph.
+
 ## [4.12.9] - 2026-03-19
 
 ### Changed
