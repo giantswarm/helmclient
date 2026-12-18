@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Update github.com/golang-jwt/jwt/v5 to v5.4.0 (giantswarm/helmclient#1037)
+
 ## [4.12.9] - 2026-03-19
 
 ### Changed
