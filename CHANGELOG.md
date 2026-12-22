@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Remove the `github.com/dgrijalva/jwt-go` replace directive. Nothing imports that module, and the replace broke `go mod tidy` once `github.com/golang-jwt/jwt/v5` entered the module graph.
 
+### Changed
+
+- Update architect to v10.20.0 (giantswarm/helmclient#1012)
+
 ## [4.12.9] - 2026-03-19
 
 ### Changed
