@@ -15,11 +15,11 @@ require (
 	github.com/prometheus/client_golang v1.23.2
 	github.com/spf13/afero v1.16.1
 	helm.sh/helm/v3 v3.21.4
-	k8s.io/api v0.36.4
-	k8s.io/apimachinery v0.36.4
-	k8s.io/client-go v0.36.4
+	k8s.io/api v0.38.0
+	k8s.io/apimachinery v0.38.0
+	k8s.io/client-go v0.38.0
 	oras.land/oras-go v1.2.7
-	sigs.k8s.io/controller-runtime v0.24.1
+	sigs.k8s.io/controller-runtime v0.25.3
 )
 
 require (
